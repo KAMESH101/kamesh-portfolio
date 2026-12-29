@@ -23,7 +23,7 @@ On Windows, if Vitest reports "failed to find the current suite", the terminal o
 
 | To change | Edit |
 |---|---|
-| Email, WhatsApp, GitHub, LinkedIn, tagline | `src/data/site.ts` |
+| Email, WhatsApp, tagline | `src/data/site.ts` |
 | Projects and case studies | `src/data/projects.ts` |
 | Services, website types, budget ranges | `src/data/services.ts` |
 | Process, FAQ, reasons, technologies | `src/data/content.ts` |

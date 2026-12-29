@@ -20,14 +20,11 @@ export interface Project {
   tech: string[]
   /** Honest note about the state of the public demo. */
   demoNote: string
-  repo: string
   live: string
   tone: 'violet' | 'peach' | 'mint'
   shots: [Shot, ...Shot[]]
   mobile?: Shot
 }
-
-const gh = 'https://github.com/KAMESH101'
 
 /** Every feature below was checked against the repository source, not only its README. */
 export const projects: Project[] = [
@@ -50,7 +47,6 @@ export const projects: Project[] = [
     ],
     tech: ['React', 'Three.js', 'React Router', 'JavaScript', 'CSS', 'Vite'],
     demoNote: 'The demo uses sample contact details, opening hours and reviews.',
-    repo: `${gh}/OGCafe`,
     live: 'https://ogcafe.vercel.app',
     tone: 'peach',
     shots: [
@@ -82,7 +78,6 @@ export const projects: Project[] = [
     tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Clerk', 'JavaScript', 'CSS'],
     demoNote:
       'The public demo is for browsing: the storefront runs on its built-in catalogue, and the orders API is not currently hosted. Checkout collects payment details as a simulation only, so never enter a real card. The store’s customer and product figures are sample content.',
-    repo: `${gh}/Shivora`,
     live: 'https://shivora-fashion.vercel.app/',
     tone: 'violet',
     shots: [
@@ -113,7 +108,6 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Razorpay', 'Leaflet', 'face-api.js'],
     demoNote:
       'This is a working prototype: accounts and bookings are stored in your own browser, and payments run in Razorpay test mode. Demo accounts are on the site’s Test Accounts page.',
-    repo: `${gh}/GrabnGo`,
     live: 'https://grabn-go-six.vercel.app/',
     tone: 'mint',
     shots: [
@@ -142,7 +136,6 @@ export const projects: Project[] = [
     ],
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     demoNote: 'The figures shown on that website are the company’s own.',
-    repo: `${gh}/Lignogold_terra_solutions`,
     live: 'https://lignogold-terra-solutions.vercel.app',
     tone: 'mint',
     shots: [
@@ -173,7 +166,6 @@ export const projects: Project[] = [
     tech: ['React', 'Supabase', 'PostgreSQL', 'Clerk', 'Razorpay', 'Framer Motion', 'CSS'],
     demoNote:
       'The demo’s database is currently offline, so the catalogue takes about ten seconds to appear while it falls back to built-in data. Checkout is for testing only.',
-    repo: `${gh}/Vendorfresh`,
     live: 'https://vendorfresh.vercel.app/',
     tone: 'peach',
     shots: [
@@ -201,7 +193,6 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Python', 'FastAPI', 'SQL', 'XGBoost'],
     demoNote:
       'Built for Dexathon 2026 by team Codofobia. It uses demo data, is not medical advice, and its free server can take up to a minute to wake up.',
-    repo: `${gh}/MEDYPHAS`,
     live: 'https://medyphas.vercel.app',
     tone: 'violet',
     shots: [

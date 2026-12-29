@@ -2,7 +2,6 @@ import { AnimatePresence, m } from 'framer-motion'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ButtonLink } from '../components/Button'
-import { GithubIcon } from '../components/icons'
 import { Screenshot } from '../components/Screenshot'
 import { categories, projects, type Project } from '../data/projects'
 import { tones } from '../lib/tones'
@@ -24,10 +23,6 @@ function ProjectCard({ project: p, wide }: { project: Project; wide: boolean }) 
           </ul>
           <div className="mt-auto flex flex-wrap gap-3">
             <Link to={`/work/${p.slug}`} aria-label={`View project: ${p.name}`} className="inline-flex min-h-12 items-center rounded-full bg-plum px-6 font-semibold text-cream transition-colors hover:bg-plum/85">View Project</Link>
-            <a href={p.repo} target="_blank" rel="noopener noreferrer" aria-label={`${p.name} source code on GitHub`}
-              className="inline-flex min-h-12 items-center gap-2 rounded-full border-[1.5px] border-plum px-5 font-semibold transition-colors hover:bg-plum hover:text-cream">
-              <GithubIcon className="size-5" /> GitHub
-            </a>
           </div>
         </div>
       </article>
@@ -64,7 +59,7 @@ export function Work() {
       <div className="mt-6 flex flex-wrap items-center justify-between gap-6 rounded-[2rem] border-[1.5px] border-line p-6 md:p-10">
         <div className="max-w-2xl">
           <h3 className="text-2xl md:text-3xl">Judge the work for yourself</h3>
-          <p className="mt-2 text-lg text-soft">I haven’t published client reviews yet. Open the live demos, read the code and ask me anything about how a project was built.</p>
+          <p className="mt-2 text-lg text-soft">I haven’t published client reviews yet. Open the live demos and ask me anything about how a project was built.</p>
         </div>
         <ButtonLink to="/#contact" variant="outline">Ask me a question</ButtonLink>
       </div>

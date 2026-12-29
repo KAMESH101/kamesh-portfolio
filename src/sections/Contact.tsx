@@ -1,7 +1,7 @@
 import { Mail } from 'lucide-react'
 import { useLocation } from 'react-router-dom'
 import { ContactForm } from '../components/ContactForm'
-import { GithubIcon, WhatsappIcon } from '../components/icons'
+import { WhatsappIcon } from '../components/icons'
 import { websiteTypes } from '../data/services'
 import { site, whatsappUrl } from '../data/site'
 
@@ -20,7 +20,6 @@ export function Contact() {
           <div className="mt-8 border-t-[1.5px] border-plum">
             <a className={row} href={`mailto:${site.email}`}><Mail className="size-6 shrink-0" aria-hidden /><span className="min-w-0 break-words">{site.email}</span></a>
             <a className={row} href={whatsappUrl()} target="_blank" rel="noopener noreferrer"><WhatsappIcon className="size-6 shrink-0" />{site.whatsappDisplay}</a>
-            <a className={row} href={site.github} target="_blank" rel="noopener noreferrer"><GithubIcon className="size-6 shrink-0" />{site.github.replace('https://', '')}</a>
           </div>
         </div>
         <div className="relative rounded-[2rem] bg-card p-6 text-ink shadow-[0_24px_60px_#17152533] md:p-10">

@@ -1,7 +1,6 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { buttonClass } from '../components/Button'
-import { GithubIcon } from '../components/icons'
 import { Reveal } from '../components/Reveal'
 import { Screenshot } from '../components/Screenshot'
 import { findProject, projects } from '../data/projects'
@@ -28,7 +27,6 @@ export function CaseStudy() {
               <p className="text-xl leading-relaxed">{p.summary}</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a href={p.live} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-plum px-6 font-semibold text-cream hover:bg-plum/85">Open live demo <ArrowUpRight className="size-5" aria-hidden /></a>
-                <a href={p.repo} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-full border-[1.5px] border-plum px-5 font-semibold hover:bg-plum hover:text-cream"><GithubIcon className="size-5" /> GitHub</a>
               </div>
             </div>
           </div>

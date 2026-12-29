@@ -4,8 +4,6 @@ import { nav, site, whatsappUrl } from '../data/site'
 const links = [
   { label: 'Email', href: `mailto:${site.email}` },
   { label: 'WhatsApp', href: whatsappUrl() },
-  { label: 'GitHub', href: site.github },
-  { label: 'LinkedIn', href: site.linkedin },
 ]
 const linkClass = 'inline-block py-1.5 underline-offset-4 hover:underline'
 

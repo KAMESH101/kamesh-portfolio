@@ -7,8 +7,6 @@ export const site = {
   /** Digits only, with country code, as wa.me expects. */
   whatsapp: '917200092556',
   whatsappDisplay: '+91 72000 92556',
-  github: 'https://github.com/KAMESH101',
-  linkedin: 'https://www.linkedin.com/in/kams001/',
 } as const
 
 export const nav = [

@@ -8,7 +8,6 @@ describe('projects', () => {
   it('has unique slugs and secure links', () => {
     expect(new Set(projects.map((p) => p.slug)).size).toBe(projects.length)
     for (const p of projects) {
-      expect(p.repo).toMatch(/^https:\/\/github\.com\/KAMESH101\//)
       expect(p.live).toMatch(/^https:\/\//)
     }
   })

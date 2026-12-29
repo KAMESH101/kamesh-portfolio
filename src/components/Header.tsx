@@ -50,7 +50,7 @@ export function Header() {
   return (
     <header ref={header} className="sticky top-0 z-40 border-b border-line bg-page">
       <div className="wrap flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
-        <Link to="/#home" onClick={() => setOpen(false)} className="flex items-center gap-2.5 font-display text-xl font-bold" aria-label={`${site.name}, home`}>
+        <Link to="/#home" onClick={() => setOpen(false)} className="flex min-h-11 items-center gap-2.5 font-display text-xl font-bold" aria-label={`${site.name}, home`}>
           <Logo className="h-7" />
           {site.name}
         </Link>

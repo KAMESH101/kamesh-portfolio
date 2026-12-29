@@ -31,7 +31,7 @@ const Mosaic = () => (
 export const Hero = () => (
   <section id="home" className="wrap grid items-center gap-12 py-12 md:py-16 lg:grid-cols-[1.08fr_1fr] lg:gap-16 lg:py-20">
     <div>
-      <h1 className="text-[clamp(2.6rem,6vw,4.75rem)] leading-[1.02] font-bold">Your Business Deserves More Than Just a Website.</h1>
+      <h1 className="text-[clamp(2.35rem,1.3rem+5.2vw,4.75rem)] leading-[1.02] font-bold">Your Business Deserves More Than Just a Website.</h1>
       <p className="mt-6 max-w-[34rem] text-lg leading-relaxed text-soft md:text-xl">
         I create beautiful, functional and responsive websites that help businesses build their online presence and connect with more customers.
       </p>

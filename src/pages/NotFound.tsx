@@ -11,9 +11,9 @@ export const NotFound = () => (
       </div>
     </div>
     <div aria-hidden="true" className="grid grid-cols-3 gap-3 text-plum">
-      <span className="grid aspect-square place-items-center rounded-tl-full bg-violet pt-[15%] pl-[15%] font-display text-6xl font-bold md:text-7xl">4</span>
+      <span className="grid aspect-square place-items-center rounded-tl-full bg-violet pl-[15%] font-display text-6xl font-bold md:text-7xl">4</span>
       <span className="aspect-square rounded-full border-[1.25rem] border-peach md:border-[2rem]" />
-      <span className="grid aspect-square place-items-center rounded-br-full bg-mint pr-[15%] pb-[15%] font-display text-6xl font-bold md:text-7xl">4</span>
+      <span className="grid aspect-square place-items-center rounded-br-full bg-mint pr-[15%] font-display text-6xl font-bold md:text-7xl">4</span>
     </div>
   </section>
 )

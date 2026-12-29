@@ -1,10 +1,7 @@
 import { Link } from 'react-router-dom'
-import { ButtonLink } from '../components/Button'
-import { GithubIcon, LinkedinIcon } from '../components/icons'
 import { Reveal } from '../components/Reveal'
 import { technologies } from '../data/content'
 import { findProject } from '../data/projects'
-import { site } from '../data/site'
 
 const skills = ['Responsive website design', 'Front-end development', 'Full-stack web applications', 'Sign-in, database and payment integration', 'Deployment and hosting setup']
 const interests = ['Interactive 3D on the web', 'Online stores and booking systems', 'Practical uses of AI in web apps', 'Accessible, fast interfaces']
@@ -48,10 +45,6 @@ export const About = () => (
         <div className="mt-9 grid gap-8 sm:grid-cols-2">
           <List title="What I do" items={skills} />
           <List title="What I enjoy" items={interests} />
-        </div>
-        <div className="mt-9 flex flex-wrap gap-3">
-          <ButtonLink to={site.github} variant="outline"><GithubIcon className="size-5" /> GitHub</ButtonLink>
-          <ButtonLink to={site.linkedin} variant="outline"><LinkedinIcon className="size-5" /> LinkedIn</ButtonLink>
         </div>
       </div>
     </div>
