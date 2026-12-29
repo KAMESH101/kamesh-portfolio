@@ -1,0 +1,105 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter/wght.css';
+@import '@fontsource-variable/space-grotesk/wght.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-plum: #171525;
+  --color-violet: #a78bfa;
+  --color-peach: #ffb86b;
+  --color-mint: #b7e4c7;
+  --color-cream: #fff9f1;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
+}
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-band: var(--band);
+  --color-danger: var(--danger);
+}
+
+:root {
+  color-scheme: light;
+  --page: #fff9f1;
+  --card: #ffffff;
+  --ink: #171525;
+  --soft: #55516a;
+  --line: #17152526;
+  --band: #171525;
+  --danger: #b3261e;
+}
+.dark {
+  color-scheme: dark;
+  --page: #171525;
+  --card: #221f35;
+  --ink: #fff9f1;
+  --soft: #c3bfd3;
+  --line: #fff9f12e;
+  --band: #0f0d1a;
+  --danger: #ffb4ab;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+    overflow-x: clip;
+  }
+  h1, h2, h3 {
+    @apply font-display font-semibold tracking-tight text-balance;
+  }
+  a, button, summary, select, label { -webkit-tap-highlight-color: transparent; }
+  button, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  ::selection { background: var(--color-violet); color: var(--color-plum); }
+}
+
+@utility wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: clamp(1.25rem, 5vw, 3rem);
+}
+@utility section {
+  padding-block: clamp(4.5rem, 10vw, 8rem);
+}
+@utility title {
+  font-size: clamp(2.1rem, 5.2vw, 3.75rem);
+  line-height: 1.04;
+}
+@utility field {
+  width: 100%;
+  min-height: 3rem;
+  border-radius: 0.875rem;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 48%, transparent);
+  background: var(--page);
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  color: var(--ink);
+  &:focus-visible { outline: 3px solid var(--color-violet); outline-offset: 1px; border-color: var(--ink); }
+  &[aria-invalid='true'] { border-color: var(--danger); }
+}
+
+/* Hero blocks settle into place once, using CSS so the first paint never waits for JavaScript. */
+@keyframes settle {
+  from { transform: scale(0.86); }
+}
+.settle { animation: settle 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .faq-plus { transform: rotate(45deg); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
