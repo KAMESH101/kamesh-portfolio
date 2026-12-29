@@ -10,11 +10,11 @@ function ProjectCard({ project: p, wide }: { project: Project; wide: boolean }) 
   return (
     <m.li initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }} className={wide ? 'md:col-span-2' : ''}>
       <article className={`flex h-full flex-col overflow-hidden rounded-[2rem] text-plum ${tones[p.tone]} ${wide ? 'lg:grid lg:grid-cols-[1.45fr_1fr] lg:items-center' : ''}`}>
-        <Link to={`/work/${p.slug}`} tabIndex={-1} aria-hidden="true" className={`group block pt-6 pl-6 md:pt-8 md:pl-8 ${wide ? 'lg:pb-8' : ''}`}>
+        <Link to={`/work/${p.slug}`} tabIndex={-1} aria-hidden="true" className={`group block px-5 pt-5 md:px-7 md:pt-7 ${wide ? 'lg:py-8 lg:pr-0 lg:pl-8' : ''}`}>
           <Screenshot shot={p.shots[0]} sizes={wide ? '(min-width: 1024px) 55vw, 100vw' : '(min-width: 768px) 45vw, 100vw'}
-            className={`aspect-[16/10] w-full rounded-l-2xl object-cover object-left-top shadow-[0_12px_32px_#17152540] transition-transform duration-500 group-hover:-translate-x-1.5 ${wide ? 'lg:rounded-2xl' : ''}`} />
+            className="aspect-[16/10] w-full rounded-2xl object-cover shadow-[0_12px_32px_#17152540] transition-transform duration-500 group-hover:-translate-y-1" />
         </Link>
-        <div className="flex grow flex-col p-6 md:p-8">
+        <div className={`flex grow flex-col p-5 pt-6 md:p-7 ${wide ? 'lg:p-8' : ''}`}>
           <p className="text-sm font-medium">{p.category} · {p.kind}</p>
           <h3 className="mt-2 text-3xl md:text-4xl">{p.name}</h3>
           <p className="mt-3 leading-relaxed">{p.summary}</p>

@@ -16,7 +16,7 @@ export function CaseStudy() {
   return (
     <article>
       <header className={`text-plum ${tones[p.tone]}`}>
-        <div className="wrap pt-8">
+        <div className="wrap pt-8 pb-10 md:pb-16">
           <Link to="/#work" className="inline-flex min-h-11 items-center gap-2 font-semibold underline-offset-4 hover:underline"><ArrowLeft className="size-4" aria-hidden /> All projects</Link>
           <div className="mt-8 grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end">
             <div>
@@ -30,7 +30,7 @@ export function CaseStudy() {
               </div>
             </div>
           </div>
-          <Screenshot shot={cover} eager sizes="(min-width: 1280px) 1184px, 92vw" className="mt-12 h-auto w-full rounded-t-3xl shadow-[0_-8px_48px_#17152533]" />
+          <Screenshot shot={cover} eager sizes="(min-width: 1280px) 1184px, 92vw" className="mt-12 h-auto w-full rounded-2xl shadow-[0_12px_40px_#17152540] md:rounded-3xl" />
         </div>
       </header>
 
@@ -64,13 +64,13 @@ export function CaseStudy() {
         {rest.map((s, i) => (
           <Reveal key={s.file} className={i === 0 ? (p.mobile ? 'md:col-span-4' : 'md:col-span-6') : 'md:col-span-3'}>
             <a href={`/projects/${s.file}-1440.webp`} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${s.alt}`} className="block">
-              <Screenshot shot={s} className="h-auto w-full rounded-3xl border border-line" />
+              <Screenshot shot={s} className="h-auto w-full rounded-2xl border border-line md:rounded-3xl" />
             </a>
           </Reveal>
         ))}
         {p.mobile && (
-          <Reveal className="mx-auto w-full max-w-[17rem] md:col-span-2 md:col-start-5 md:row-start-1">
-            <Screenshot shot={p.mobile} mobile sizes="272px" className="aspect-[9/16] w-full rounded-[2rem] border-4 border-ink object-cover object-top" />
+          <Reveal className={`relative grid place-items-center rounded-3xl p-6 md:col-span-2 md:col-start-5 md:row-start-1 md:self-stretch ${tones[p.tone]}`}>
+            <Screenshot shot={p.mobile} mobile sizes="272px" className="aspect-[9/16] w-full max-w-60 rounded-[1.75rem] border-4 border-plum object-cover object-top md:absolute md:top-6 md:h-[calc(100%-3rem)] md:w-auto md:max-w-[calc(100%-2rem)]" />
           </Reveal>
         )}
       </section>

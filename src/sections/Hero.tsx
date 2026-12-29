@@ -6,6 +6,7 @@ import { projects } from '../data/projects'
 const shot = (slug: string) => projects.find((p) => p.slug === slug)!
 const cafe = shot('og-box-cafe')
 const shop = shot('shivora')
+const shopTile = { file: 'shivora-tile', alt: 'Two fashion products with prices from the Shivora shop page' }
 const tile = 'settle block overflow-hidden rounded-[8%] '
 const image = 'size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]'
 
@@ -18,7 +19,7 @@ const Mosaic = () => (
     </Link>
     <span className="settle rounded-full bg-mint" style={{ animationDelay: '120ms' }} />
     <Link to={`/work/${shop.slug}`} aria-label={`View ${shop.name}`} className="settle group col-span-2 row-span-2 block overflow-hidden rounded-3xl border-[1.5px] border-line" style={{ animationDelay: '160ms' }}>
-      <Screenshot shot={shop.shots[1]} eager sizes="(min-width: 1024px) 48vw, 100vw" className={`${image} object-[72%_70%]`} />
+      <Screenshot shot={shopTile} square eager sizes="(min-width: 1024px) 24vw, 50vw" className={image} />
     </Link>
     <span className="settle rounded-tl-full bg-peach" style={{ animationDelay: '200ms' }} />
     <Link to={`/work/${cafe.slug}`} aria-label={`View ${cafe.name} on a phone`} className={`${tile}group row-span-2 rounded-3xl! border-[3px] border-ink bg-plum`} style={{ animationDelay: '240ms' }}>

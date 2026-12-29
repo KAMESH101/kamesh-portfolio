@@ -4,15 +4,16 @@ import type { Shot } from '../data/projects'
 interface Props {
   shot: Shot
   mobile?: boolean
+  square?: boolean
   eager?: boolean
   sizes?: string
   className?: string
 }
 
-export function Screenshot({ shot, mobile = false, eager = false, sizes = '(min-width: 768px) 50vw, 100vw', className = '' }: Props) {
+export function Screenshot({ shot, mobile = false, square = false, eager = false, sizes = '(min-width: 768px) 50vw, 100vw', className = '' }: Props) {
   const [failed, setFailed] = useState(false)
-  const [small, large] = mobile ? [400, 780] : [720, 1440]
-  const [width, height] = mobile ? [780, 1688] : [1440, 900]
+  const [small, large] = square ? [320, 576] : mobile ? [400, 780] : [720, 1440]
+  const [width, height] = square ? [576, 576] : mobile ? [780, 1688] : [1440, 900]
   const src = (w: number) => `/projects/${shot.file}-${w}.webp`
 
   if (failed)
